@@ -1,0 +1,18 @@
+[project]
+name = "phasmophobia-tool-2026"
+version = "0.3.0"
+description = "Sample preset printer for Phasmophobia"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+phasmophobia-tool-2026 = "phasmophobia_tool_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# dbpb-b315
+# p5quuj
